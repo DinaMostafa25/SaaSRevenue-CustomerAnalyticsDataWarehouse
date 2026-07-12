@@ -232,7 +232,3 @@ Basic validation is performed by:
 
 ---
 
-## Author
-
-Data Warehouse & Analytics Project  
-Built for SaaS revenue intelligence and business performance tracking.
